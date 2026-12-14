@@ -16,25 +16,3 @@ print(f"Highest roll: {max(lst)}")
 print(f"Lowest roll: {min(lst)}")
 print(f"Sixes rolled: {lst.count(6)}")
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
