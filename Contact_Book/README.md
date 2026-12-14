@@ -1,87 +1,62 @@
-# 📒 Contact Book – Python
+# Contact Book
 
-A simple command-line Contact Book application built using Python. It allows users to manage their contacts through an interactive menu, with options to add, view, search, update, and delete contact information.
+A menu-driven Python command-line application for managing contacts with full CRUD (Create, Read, Update, Delete) functionality, case-insensitive name matching, and 10-digit phone number validation.
 
-## ✨ Features
+Built with pure Python using no external dependencies.
 
-- **Add Contact:** Add a new contact with a name and a 10-digit phone number.
-- **View Contacts:** Display all saved contacts.
-- **Search Contact:** Find a contact by name.
-- **Update Contact:** Update the phone number of an existing contact.
-- **Delete Contact:** Remove a contact from the contact list.
-- **Duplicate Prevention:** Prevents adding contacts with names that already exist.
-- **Case-Insensitive Matching:** Contact names can be searched, updated, and deleted regardless of capitalization.
-- **Input Validation:** Checks for empty names and validates phone numbers to ensure they contain exactly 10 digits.
-- **Interactive Menu:** Provides a simple menu-driven interface for easy navigation.
+## Features
 
-## 🛠️ Concepts Used
+1. **Add Contact**
+   - Strips leading/trailing whitespace and rejects empty names.
+   - Prevents duplicate entries using case-insensitive name checks.
+   - Validates that phone numbers contain exactly 10 numeric digits.
+2. **View All Contacts**
+   - Displays all stored contacts in `Name: Phone Number` format, or notifies the user if the list is empty.
+3. **Search Contact**
+   - Performs a case-insensitive lookup and displays the matching contact with its original capitalization preserved.
+4. **Update Contact**
+   - Finds an existing contact regardless of input casing, validates the new 10-digit phone number, and updates the record without altering the original name's capitalization.
+5. **Delete Contact**
+   - Locates and removes an existing contact using case-insensitive matching.
+6. **Pre-loaded Sample Data**
+   - Comes initialized with 10 sample contacts so you can test viewing, searching, updating, and deleting immediately.
 
-This project helped me practice and apply the following Python concepts:
+## Requirements
 
-- Functions and modular programming
-- Dictionaries and dictionary methods
-- `if`, `elif`, and `else` statements
-- `for` and `while` loops
-- `break` statements
-- `for-else` loops
-- String methods such as `strip()`, `lower()`, and `isdigit()`
-- Input validation
-- List and dictionary iteration
-- The `any()` built-in function
-- Basic CRUD operations (Create, Read, Update, Delete)
+- Python 3.x (Standard Library only — no third-party packages required)
 
-## 🚀 Getting Started
+## Setup & Usage
 
-### Prerequisites
-
-- Python 3.x installed on your system.
-
-### Run the Project
-
-1. Clone the repository:
-
+1. **Clone the repository and navigate to the project folder:**
    ```bash
-   git clone https://github.com/spdoshi23/python_practice.git
+   git clone [https://github.com/spdoshi23/python_projects.git](https://github.com/spdoshi23/python_projects.git)
+   cd python_projects/Contact_Book
    ```
+   *(Adjust the folder name if your directory is named differently.)*
 
-2. Navigate to the project directory:
-
-   ```bash
-   cd python_practice
-   ```
-
-3. Run the Contact Book program:
-
+2. **Run the script:**
    ```bash
    python contact_book.py
    ```
+   *(Replace `contact_book.py` with your actual filename if different.)*
 
-## 📸 How It Works
+## Sample Menu
 
-When the program starts, it displays a menu with six options:
+```text
+===================CONTACT BOOK===================
+1. Add Contact
+2. View All Contacts
+3. Search Contact
+4. Update Contact
+5. Delete Contact
+6. Exit
+Enter your choice:
+```
 
-| Option | Operation |
-|:---:|---|
-| 1 | Add Contact |
-| 2 | View All Contacts |
-| 3 | Search Contact |
-| 4 | Update Contact |
-| 5 | Delete Contact |
-| 6 | Exit |
+## Notes
 
-Select an option by entering its corresponding number and follow the instructions displayed in the terminal.
+- Contacts are stored in an in-memory Python dictionary (`contacts`), so changes persist only for the current session and reset to the default sample data when the program restarts.
 
-## ⚠️ Note
+## Author
 
-- Contacts are stored in a Python dictionary while the program is running.
-- The contact data resets to the predefined sample contacts when the program is restarted.
-- Phone numbers must contain exactly 10 digits.
-- Contact names are matched without considering capitalization.
-
-## 🎯 Purpose
-
-This project was built as part of my journey toward learning Python programming. The goal was to strengthen my understanding of core Python fundamentals by applying them to a practical, menu-driven application.
-
----
-
-**Built with Python 🐍**
+**Shubham Doshi** — [@spdoshi23](https://github.com/spdoshi23)
